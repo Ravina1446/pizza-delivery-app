@@ -1,0 +1,86 @@
+/* CSS Variables for Pizza House Design System */
+:root {
+  --font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Color Palette - Premium Warm Dark Theme */
+  --bg-main: #0c0b0f;
+  --bg-surface: #14121a;
+  --bg-card: rgba(30, 27, 40, 0.65);
+  --border-glass: rgba(255, 255, 255, 0.06);
+  --border-glass-hover: rgba(255, 255, 255, 0.15);
+  
+  --primary: #ff5c28;
+  --primary-hover: #ff7647;
+  --primary-glow: rgba(255, 92, 40, 0.3);
+  --secondary: #ffad1f;
+  
+  --text-primary: #f5f4f8;
+  --text-secondary: #a3a1b0;
+  --text-muted: #6e6c7c;
+  
+  /* Status Colors */
+  --success: #10b981;
+  --success-glow: rgba(16, 185, 129, 0.2);
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --error-glow: rgba(239, 68, 68, 0.2);
+  
+  /* Pizza Ingredient Visual Colors */
+  --pizza-dough: #eecf9c;
+  --pizza-crust: #c88836;
+  --sauce-marinara: #c0392b;
+  --sauce-garlic: #f5f5dc;
+  --sauce-buffalo: #e67e22;
+  --sauce-bbq: #5c3a21;
+  --sauce-pesto: #27ae60;
+  
+  --cheese-moz: #fdfefe;
+  --cheese-ched: #f39c12;
+  --cheese-rico: #f9ebea;
+  --cheese-feta: #fcf3cf;
+  --cheese-vegan: #fad7a0;
+
+  /* Shadow & Blur Effects */
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --shadow-glow: 0 0 20px rgba(255, 92, 40, 0.15);
+  --blur-amount: 16px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Base resets inside theme */
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(var(--blur-amount));
+  -webkit-backdrop-filter: blur(var(--blur-amount));
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-glass);
+  border-radius: 16px;
+}
+
+.glass-panel:hover {
+  border-color: var(--border-glass-hover);
+}
+
+.glow-btn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: white;
+  border: none;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  box-shadow: 0 4px 14px var(--primary-glow);
+}
+
+.glow-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--primary-glow);
+  filter: brightness(1.1);
+}
+
+.glow-btn:active {
+  transform: translateY(1px);
+}
